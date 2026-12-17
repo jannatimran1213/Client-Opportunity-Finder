@@ -2,7 +2,7 @@
 from bs4 import BeautifulSoup
 from urllib.parse import urlparse
 import urllib3
-
+from app.services.website_audit.website_fetch import fetch_html as _shared_fetch_html
 # Disable SSL warnings for audit purposes
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 

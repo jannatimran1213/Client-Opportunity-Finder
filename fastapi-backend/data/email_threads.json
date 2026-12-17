@@ -1,0 +1,46 @@
+[
+  {
+    "id": "87498630-cb85-41e2-b829-6e5ea5ee24ac",
+    "contact_email": "hafiztayab1000@gmail.com",
+    "contact_name": "hafiztayab1000",
+    "subject": "Helping Cipriani Delight More Guests",
+    "status": "active",
+    "message_count": 3,
+    "last_message_at": "2026-07-20T02:45:34.657205",
+    "created_at": "2026-06-18T17:28:00.293340",
+    "updated_at": "2026-07-20T02:45:34.657205"
+  },
+  {
+    "id": "97aa115b-169f-483b-a3ab-37e352a51772",
+    "contact_email": "reservations@freemansrestaurant.com",
+    "contact_name": "reservations",
+    "subject": "Discovering New Ways to Attract Diners to Freemans Restaurant",
+    "status": "active",
+    "message_count": 1,
+    "last_message_at": "2026-06-18T17:30:58.533745",
+    "created_at": "2026-06-18T17:30:58.533745",
+    "updated_at": "2026-06-18T17:30:58.533745"
+  },
+  {
+    "id": "cd482324-d07c-4152-a3ff-12e4dfa58978",
+    "contact_email": "minahil.ics@gmail.com",
+    "contact_name": "minahil.ics",
+    "subject": "BizNav \u2013 quick look at your UAE site reveals growth chances",
+    "status": "active",
+    "message_count": 0,
+    "last_message_at": "2026-11-10T20:00:51.591948",
+    "created_at": "2026-11-10T20:00:51.591948",
+    "updated_at": "2026-11-10T20:00:51.591948"
+  },
+  {
+    "id": "3750cf34-7ad9-4a3f-9794-1efb434cb6dd",
+    "contact_email": "info@thebiznav.com",
+    "contact_name": "info",
+    "subject": "BizNav \u2013 quick look at thebiznav.com\u2019s hidden growth levers",
+    "status": "active",
+    "message_count": 0,
+    "last_message_at": "2026-11-10T20:13:43.795537",
+    "created_at": "2026-11-10T20:13:43.795537",
+    "updated_at": "2026-11-10T20:13:43.795537"
+  }
+]
